@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <!-- Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Koch Baupartner GmbH | Bauen mit Qualität und Vertrauen</title>
+    <meta
+      name="description"
+      content="Koch Baupartner GmbH aus Olpe – Ihr zuverlässiger Partner für Neubau, Umbau und Sanierung. Qualität, Erfahrung und persönliche Betreuung aus einer Hand."
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css"
+    />
+
+    <!-- Alpine.js (deferred: runs after the scripts at the end of <body>) -->
+    <script defer src="assets/js/alpine.js"></script>
+  </head>
+
+  <body
+    class="home wp-singular page-template page-template-page-home page-template-page-home-php page page-id-23 wp-custom-logo wp-theme-mdk-mediadesign"
+    x-data="lightbox"
+  >
+    <div id="page" class="site">
+      <a class="skip-link screen-reader-text" href="#primary"
+        >Skip to content</a
+      >
+
+      <!-- Loader -->
+      <div
+        x-data="{ show: true }"
+        x-init="setTimeout(() => show = false)"
+        x-show="show"
+        x-transition.opacity.duration.500ms
+        class="fixed inset-0 bg-white z-9999999"
+      ></div>
+
+      <!-- Header -->
+      <header
+        class="py-25 min-h-90 xsm:min-h-120 flex items-center z-50 bg-white sticky top-0 shadow"
+        x-data="{ open: false }"
+        @keydown.window.escape="open = false"
+        @click="if ($event.target.tagName === 'A') open = false"
+      >
+        <div class="container px-16!">
+          <div class="flex justify-between items-center gap-100">
+            <a
+              href="/index.htm  "
+              aria-label="Homepage"
+              class="w-160 xsm:w-250"
+            >
+              <img
+                src="assets/icons/Logo ohne Unterzeile.svg"
+                alt="Koch Baupartner"
+              />
+            </a>
+            <div>
+              <button
+                class="text-green shrink-0 border p-10 border-white hover:border-green tran_all"
+                @click="open = !open"
+                aria-label="Menüumschalter"
+                title="Menüumschalter"
+              >
+                <svg
+                  x-show="open"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+                >
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M18 6L6 18" />
+                  <path d="M6 6l12 12" />
+                </svg>
+                <svg
+                  x-show="!open"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  class="icon icon-tabler-menu"
+                >
+                  <path d="M4 16h32" />
+                  <path d="M4 24h32" />
+                </svg>
+              </button>
+              <div
+                x-show="open"
+                x-transition:enter="transition-opacity ease-in-out duration-300"
+                x-transition:enter-start="opacity-0"
+                x-transition:enter-end="opacity-100"
+                x-transition:leave="transition-opacity ease-in-out duration-300"
+                x-transition:leave-start="opacity-100"
+                x-transition:leave-end="opacity-0"
+                class="fixed left-0 top-90 xsm:top-120 size-full shadow-lg z-9999 py-6 bg-gray"
+                style="display: none"
+              >
+                <nav
+                  class="overflow-y-auto scrollbar_none max-h-[calc(100dvh-90px)] xsm:max-h-[calc(100dvh-120px)] container px-16! font-light py-40 xl:py-115 text-24 text-[#2E2E2E]"
+                  aria-label="Hauptmenü"
+                >
+                  <ul
+                    id="menu-header-menu"
+                    class="mega_menu grid sm:grid-cols-2 lg:grid-cols-3 xl:flex gap-20 xl:gap-55 flex-wrap"
+                  >
+                    <li
+                      id="menu-item-55"
+                      class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-23 current_page_item menu-item-55"
+                    >
+                      <a
+                        href="https://www.koch-baupartner.de/"
+                        aria-current="page"
+                        >Startseite</a
+                      >
+                    </li>
+                    <li
+                      id="menu-item-54"
+                      class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-54"
+                    >
+                      <a href="https://www.koch-baupartner.de/unternehmen/"
+                        >Unternehmen</a
+                      >
+                      <ul class="sub-menu">
+                        <li
+                          id="menu-item-65"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-65"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/unternehmen/#unternehmensgeschichte"
+                            >Unternehmensgeschichte</a
+                          >
+                        </li>
+
+                        <li
+                          id="menu-item-66"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-66"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/unternehmen/#partner"
+                            >Team / Qualifikationen</a
+                          >
+                        </li>
+                        <li
+                          id="menu-item-68"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-68"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/unternehmen/#partner"
+                            >Werte</a
+                          >
+                        </li>
+                      </ul>
+                    </li>
+                    <li
+                      id="menu-item-53"
+                      class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-53"
+                    >
+                      <a href="https://www.koch-baupartner.de/leistungen/"
+                        >Leistungen</a
+                      >
+                      <ul class="sub-menu">
+                        <li
+                          id="menu-item-60"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-60"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/leistungen/#was-wir-bauen"
+                            >Garten- & Landschaftsbau
+                          </a>
+                        </li>
+                        <li
+                          id="menu-item-61"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-61"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/leistungen/#wie-wir-bauen"
+                            >Tiefbau
+                          </a>
+                        </li>
+                        <li
+                          id="menu-item-62"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-62"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/leistungen/#weitere-leistungen"
+                            >Abbruch
+                          </a>
+                        </li>
+                        <li
+                          id="menu-item-62"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-62"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/leistungen/#weitere-leistungen"
+                            >Winterdienst</a
+                          >
+                        </li>
+                      </ul>
+                    </li>
+                    <li
+                      id="menu-item-52"
+                      class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52"
+                    >
+                      <a href="https://www.koch-baupartner.de/referenzen/"
+                        >Referenzen</a
+                      >
+                    </li>
+                    <li
+                      id="menu-item-56"
+                      class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-56"
+                    >
+                      <a href="https://www.koch-baupartner.de/kontakt/"
+                        >Kontakt</a
+                      >
+                      <ul class="sub-menu">
+                        <li
+                          id="menu-item-63"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-63"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/kontakt/#kontaktformular"
+                            >Kontaktformular</a
+                          >
+                        </li>
+                        <li
+                          id="menu-item-64"
+                          class="menu-item menu-item-type-custom menu-item-object-custom menu-item-64"
+                        >
+                          <a
+                            href="https://www.koch-baupartner.de/kontakt/#ansprechpartner"
+                            >Ansprechpartner</a
+                          >
+                        </li>
+                      </ul>
+                    </li>
+                    <li
+                      id="menu-item-51"
+                      class="menu-item menu-item-type-post_type menu-item-object-page menu-item-51"
+                    >
+                      <a href="https://www.koch-baupartner.de/aktuelles/"
+                        >Aktuelles</a
+                      >
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main -->
+      <main id="primary">
+        <!-- Hero -->
+        <div class="bg-grad py-12 text-white">
+          <div class="container px-16!">
+            <div
+              class="flex flex-wrap sm:justify-between items-center gap-12 uppercase"
+            >
+              <a href="" class="text-h2">Garten- & Landschaftsbau</a>
+              |
+              <a href="" class="text-h2">Tiefbau</a>
+              |
+              <a href="" class="text-h2">Abbruch</a>
+              |
+              <a href="" class="text-h2">Winterdienst</a>
+            </div>
+          </div>
+        </div>
+        <!-- Hero slider -->
+        <section
+          class="bg-green relative z-1 sm:min-h-[calc(100dvh-90px)] flex flex-col justify-end sm:pb-170 sm:pt-300"
+        >
+          <div class="container 4xl:max-w-full 4xl:pl-0! 4xl:pr-16!">
+            <div
+              class="bg-green/90 text-white py-16 xsm:py-40 sm:p-30 w-fit xl:max-w-[48%] 4xl:pl-[calc((100%-1368px)/2)]!"
+            >
+              <h1 class="text-h1 uppercase font-medium mb-10">
+                Erfahrung. Qualität. <br />Zuverlässlichkeit. <br />
+                seit 1959
+              </h1>
+              <div class="text mb-8 xl:mb-15 text-h3 font-normal!">
+                <p>
+                  Großprojekt oder kleiner Garten: Wenn’s gut und schön werden
+                  soll, zählen Können und Überblick.
+                </p>
+              </div>
+              <a
+                href="/unternehmen"
+                class="animated_line uppercase text-h3 font-medium"
+                >Unsere Leistungen  &gt; &gt;</a
+              >
+            </div>
+          </div>
+          <div class="relative -order-1 sm:static">
+            <div class="w-full sm:absolute -z-1 inset-0 not-sm:aspect-video">
+              <div
+                class="swiper hero_swiper size-full swiper-fade swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden"
+              >
+                <div
+                  class="swiper-wrapper size-full"
+                  id="swiper-wrapper-022786e057c48d102"
+                  aria-live="off"
+                  style="transition-duration: 0ms; transition-delay: 0ms"
+                >
+                  <div
+                    class="swiper-slide bg-white size-full"
+                    style="
+                      width: 1912px;
+                      opacity: 1;
+                      transform: translate3d(0px, 0px, 0px);
+                      transition-duration: 0ms;
+                    "
+                    role="group"
+                    aria-label="1 / 4"
+                  >
+                    <div class="image size-full">
+                      <img
+                        width="2500"
+                        height="1667"
+                        src="assets/images/Hero-sec1.webp"
+                        class="size-full object-cover"
+                        alt=""
+                        decoding="async"
+                        fetchpriority="high"
+                        srcset="
+                          assets/images/Hero-sec1.webp 2500w,
+                          assets/images/Hero-sec1.webp  300w,
+                          assets/images/Hero-sec1.webp 1024w,
+                          assets/images/Hero-sec1.webp  768w,
+                          assets/images/Hero-sec1.webp 1536w,
+                          assets/images/Hero-sec1.webp 2048w
+                        "
+                        sizes="(max-width: 2500px) 100vw, 2500px"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-slide bg-white size-full"
+                    style="
+                      width: 1912px;
+                      opacity: 1;
+                      transform: translate3d(-1912px, 0px, 0px);
+                      transition-duration: 0ms;
+                    "
+                    role="group"
+                    aria-label="2 / 4"
+                  >
+                    <div class="image size-full">
+                      <img
+                        width="2500"
+                        height="1667"
+                        src="https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift.jpg"
+                        class="size-full object-cover"
+                        alt=""
+                        decoding="async"
+                        srcset="
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift.jpg           2500w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift-300x200.jpg    300w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift-1024x683.jpg  1024w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift-768x512.jpg    768w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift-1536x1024.jpg 1536w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner-buerogebaeude_olpe_in_der_trift-2048x1366.jpg 2048w
+                        "
+                        sizes="(max-width: 2500px) 100vw, 2500px"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-slide bg-white size-full swiper-slide-prev"
+                    style="
+                      width: 1912px;
+                      opacity: 1;
+                      transform: translate3d(-3824px, 0px, 0px);
+                      transition-duration: 0ms;
+                    "
+                    role="group"
+                    aria-label="3 / 4"
+                  >
+                    <div class="image size-full">
+                      <img
+                        width="2016"
+                        height="1512"
+                        src="https://www.koch-baupartner.de/wp-content/uploads/2026/01/PSS-10_Rueckfront_24082023-Kopie-1.jpg"
+                        class="size-full object-cover"
+                        alt=""
+                        decoding="async"
+                        srcset="
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/PSS-10_Rueckfront_24082023-Kopie-1.jpg           2016w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/PSS-10_Rueckfront_24082023-Kopie-1-300x225.jpg    300w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/PSS-10_Rueckfront_24082023-Kopie-1-1024x768.jpg  1024w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/PSS-10_Rueckfront_24082023-Kopie-1-768x576.jpg    768w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/PSS-10_Rueckfront_24082023-Kopie-1-1536x1152.jpg 1536w
+                        "
+                        sizes="(max-width: 2016px) 100vw, 2016px"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-slide bg-white size-full swiper-slide-visible swiper-slide-fully-visible swiper-slide-active"
+                    role="group"
+                    aria-label="4 / 4"
+                    style="
+                      width: 1912px;
+                      opacity: 1;
+                      transform: translate3d(-5736px, 0px, 0px);
+                      transition-duration: 0ms;
+                    "
+                  >
+                    <div class="image size-full">
+                      <img
+                        width="2500"
+                        height="1667"
+                        src="https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe.jpg"
+                        class="size-full object-cover"
+                        alt=""
+                        decoding="async"
+                        loading="lazy"
+                        srcset="
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe.jpg           2500w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe-300x200.jpg    300w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe-1024x683.jpg  1024w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe-768x512.jpg    768w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe-1536x1024.jpg 1536w,
+                          https://www.koch-baupartner.de/wp-content/uploads/2026/01/koch_baupartner_mehrfamilienhaus_olpe-2048x1366.jpg 2048w
+                        "
+                        sizes="auto, (max-width: 2500px) 100vw, 2500px"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="arr">
+                  <a class="contt active" href="#start">
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                  </a>
+                </div>
+                <span
+                  class="swiper-notification"
+                  aria-live="assertive"
+                  aria-atomic="true"
+                ></span>
+              </div>
+            </div>
+            <div
+              class="swiper-pagination hero_swiper_pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"
+            >
+              <span
+                class="swiper-pagination-bullet"
+                tabindex="0"
+                role="button"
+                aria-label="Go to slide 1"
+              ></span>
+              <span
+                class="swiper-pagination-bullet"
+                tabindex="0"
+                role="button"
+                aria-label="Go to slide 2"
+              ></span>
+              <span
+                class="swiper-pagination-bullet"
+                tabindex="0"
+                role="button"
+                aria-label="Go to slide 3"
+              ></span>
+              <span
+                class="swiper-pagination-bullet swiper-pagination-bullet-active"
+                tabindex="0"
+                role="button"
+                aria-label="Go to slide 4"
+                aria-current="true"
+              ></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Herzlich Willkommen -->
+        <section class="py-spc scroll-mt-20" id="start">
+          <div class="container lg:pr-0">
+            <div class="flex flex-col lg:flex-row gap-20 md:gap-40">
+              <div
+                class="img w-full lg:w-1/2 relative aspect-video lg:min-h-500"
+              >
+                <img
+                  width="630"
+                  height="630"
+                  src="assets/images/Herzlich Willkommen.webp"
+                  class="absolute inset-0 size-full object-cover object-center"
+                  alt=""
+                  decoding="async"
+                  loading="lazy"
+                  srcset="
+                    assets/images/Herzlich Willkommen.webp        630w,
+                    assets/images/Herzlich Willkommen.webp 300w,
+                    assets/images/Herzlich Willkommen.webp 150w
+                  "
+                  sizes="auto, (max-width: 630px) 100vw, 630px"
+                />
+              </div>
+              <div class="content w-full lg:w-1/2 xl:py-50">
+                <h2
+                  class="title w-fit text-h3 font-medium text-green border-b uppercase mb-8 xl:mb-17"
+                >
+                  Herzlich Willkommen
+                </h2>
+                <h3 class="text-h1 uppercase font-medium mb-14 xl:mb-28">
+                  60 Jahre Erfahrung. <br> Heute für Sie im Einsatz.
+                </h3>
+                <div class="text mb-18 md:mb-34 xl:mb-60">
+                  <p>
+                    Ob neuer Garten, professionelle Erdarbeiten, ein geplanter
+                    Abbruch oder sichere Wege im Winter: Bei Nohl GmbH erhalten
+                    Sie professionelle Leistungen rund um Garten- und
+                    Landschaftsbau, Tiefbau, Abbruch und Winterdienst –
+                    zuverlässig, fachgerecht und aus einer Hand.
+                  </p>
+                </div>
+                <div
+                  class="grid md:grid-cols-2 mb-18 xl:mb-36 gap-16 xl:gap-25"
+                >
+                  <div>
+                    <a
+                      href="https://www.koch-baupartner.de/referenzen/"
+                      class="flex! items-center gap-9 mb-4 xl:mb-8"
+                    >
+                      <img
+                        width="21"
+                        height="21"
+                        src="assets/icons/RightArrow.svg"
+                        class="attachment-right icon size-right"
+                        alt="right icon"
+                        decoding="async"
+                        loading="lazy"
+                      />
+                      <span class="underline font-medium">Referenzen</span>
+                    </a>
+                    <div class="text">
+                      <p>
+                        Qualität und Zuverlässigkeit stehen bei uns an erster
+                        Stelle – Erfahrung, die überzeugt.
+                      </p>
+                    </div>
+                  </div>
+                  <div>
+                    <a
+                      href="https://www.koch-baupartner.de/kontakt/#ansprechpartner"
+                      class="flex! items-center gap-9 mb-4 xl:mb-8"
+                    >
+                      <img
+                        width="21"
+                        height="21"
+                        src="assets/icons/RightArrow.svg"
+                        class="attachment-right icon size-right"
+                        alt="right icon"
+                        decoding="async"
+                        loading="lazy"
+                      />
+                      <span class="underline font-medium">Persönliche Ansprechpartner</span>
+                    </a>
+                    <div class="text">
+                      <p>
+                       Als regionales Unternehmen setzen wir auf persönliche Betreuung und partnerschaftliche Zusammenarbeit.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <a
+                  href="/kontakt/"
+                  class="relative isolate overflow-hidden bg-grad text-white py-8 px-16 font-medium text-h3 before:absolute before:inset-0 before:-z-10 before:bg-darkgreen before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100"
+                  >Kontakt aufnehmen <span class="ml-12">→</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Unternehmen -->
+        <section class="bg-mercury relative z-20 pt-50">
+          <div class="container">
+            <div class="flex flex-col lg:flex-row gap-y-20 md:gap-y-40">
+              <div class="content w-full lg:py-50 -me-12">
+                <h2
+                  class="title w-fit text-h3 font-medium text-green border-b uppercase mb-15"
+                >
+                  Unternehmen
+                </h2>
+                <h3 class="text-h1 uppercase font-medium mb-14 xl:mb-28">
+                  Wir machen mehr aus Ihrem Grundstück.
+                </h3>
+                <div class="text mb-14 xl:mb-28">
+                  <p>
+                    Von Garten- und Landschaftsbau über Tiefbau und Abbruch bis
+                    zum Winterdienst übernehmen wir vielfältige Arbeiten rund um
+                    Grundstücke, Außenanlagen und Baustellen. Als erfahrenes
+                    Unternehmen aus Reichshof sind wir für private Kunden,
+                    Unternehmen, Hausverwaltungen und Kommunen im
+                    Oberbergischen, im Kreis Olpe und im angrenzenden Rheinland
+                    im Einsatz.
+                  </p>
+                  <p>Erfahrung. Qualität. Zuverlässlichkeit. Aus einer Hand.</p>
+                </div>
+                <a
+                  href="/kontakt/"
+                  class="relative isolate overflow-hidden bg-grad text-white py-8 px-16 font-medium text-h3 before:absolute before:inset-0 before:-z-10 before:bg-darkgreen before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100"
+                  >Kontakt aufnehmen <span class="ml-12">→</span></a
+                >
+              </div>
+              <div class="image flex justify-end items-end">
+                <img
+                  width="1024"
+                  height="942"
+                  src="assets/images/Unternehmen.webp"
+                  class="attachment-large size-large"
+                  alt=""
+                  decoding="async"
+                  loading="lazy"
+                  srcset="
+                    assets/images/Unternehmen.webp 1024w,
+                    assets/images/Unternehmen.webp  300w,
+                    assets/images/Unternehmen.webp  768w,
+                    assets/images/Unternehmen.webp 1536w,
+                    assets/images/Unternehmen.webp 1874w
+                  "
+                  sizes="auto, (max-width: 1024px) 100vw, 1024px"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="absolute inset-0 -z-10">
+            <img
+              src="/assets//images/Bildschirmfoto.webp"
+              alt="wall-texture"
+              class="size-full object-cover object-center"
+            />
+          </div>
+
+          <div
+            class="absolute bottom-20 right-10 max-w-280 p-10 text-h4 font-light text-black not-4xl:bg-white/60"
+          >
+            Thomas Backmann (Ansprechpartner für Tiefbau, Abriss und
+            Winterdienst) Karsten Jung (Inhaber)
+          </div>
+          <div
+            class="absolute -bottom-4 right-10 aspect-330/330 -z-10"
+          >
+           <img src="assets/icons/icon.svg" alt="" class="size-full object-center object-cover">
+          </div>
+        </section>
+
+        <!-- Referenzen -->
+        <section class="my-spc">
+          <div class="container">
+            <h2
+              class="title w-fit text-h3 font-medium text-green border-b uppercase mb-8 xl:mb-17"
+            >
+              Referenzen
+            </h2>
+            <h3 class="text-h1 uppercase font-medium mb-14 xl:mb-28">
+              Erfolgreiche Projekte im Überblick
+            </h3>
+            <div
+              class="grid xsm:grid-cols-2 lg:grid-cols-3 gap-16 xxl:gap-60 mb-26 xl:mb-56"
+            >
+              <a
+                href="https://www.koch-baupartner.de/referenzen/modernes-einfamilienhaus/"
+                class="size-full"
+              >
+                <img
+                  width="1024"
+                  height="576"
+                  src="assets/images/Referenzen1.jpg"
+                  class="size-full object-cover wp-post-image"
+                  alt=""
+                  decoding="async"
+                  loading="lazy"
+                  srcset="
+                    assets/images/Referenzen1.jpg 1024w,
+                    assets/images/Referenzen1.jpg  300w,
+                    assets/images/Referenzen1.jpg  768w,
+                    assets/images/Referenzen1.jpg 1536w,
+                    assets/images/Referenzen1.jpg 2048w
+                  "
+                  sizes="auto, (max-width: 1024px) 100vw, 1024px"
+                />
+              </a>
+              <a
+                href="https://www.koch-baupartner.de/referenzen/mehrfamilienhaus-im-rohbau-in-wenden-gerlingen/"
+                class="size-full"
+              >
+                <img
+                  width="1024"
+                  height="576"
+                  src="assets/images/Referenzen2.jpg"
+                  class="size-full object-cover wp-post-image"
+                  alt=""
+                  decoding="async"
+                  loading="lazy"
+                  srcset="
+                    assets/images/Referenzen2.jpg 1024w,
+                    assets/images/Referenzen2.jpg  300w,
+                    assets/images/Referenzen2.jpg  768w,
+                    assets/images/Referenzen2.jpg 1536w,
+                    assets/images/Referenzen2.jpg 2048w
+                  "
+                  sizes="auto, (max-width: 1024px) 100vw, 1024px"
+                />
+              </a>
+              <a
+                href="https://www.koch-baupartner.de/referenzen/mehrfamilienhaus-in-drolshagen/"
+                class="size-full"
+              >
+                <img
+                  width="1024"
+                  height="683"
+                  src="assets/images/Referenzen3.jpg"
+                  class="size-full object-cover wp-post-image"
+                  alt="Neubau Bestattungshaus Olpe ©Volker Schneider"
+                  decoding="async"
+                  loading="lazy"
+                  srcset="
+                    assets/images/Referenzen3.jpg 1024w,
+                    assets/images/Referenzen3.jpg  300w,
+                    assets/images/Referenzen3.jpg  768w,
+                    assets/images/Referenzen3.jpg 1536w,
+                    assets/images/Referenzen3.jpg 2048w
+                  "
+                  sizes="auto, (max-width: 1024px) 100vw, 1024px"
+                />
+              </a>
+            </div>
+            <div class="text-center">
+              <a
+                  href="/kontakt/"
+                  class="relative isolate overflow-hidden bg-grad text-white py-8 px-16 font-medium text-h3 before:absolute before:inset-0 before:-z-10 before:bg-darkgreen before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100"
+                  >Kontakt aufnehmen <span class="ml-12">→</span></a
+                >
+            </div>
+          </div>
+        </section>
+
+        <!-- Aktuelles -->
+        <section class="my-spc relative z-10">
+          <div class="container">
+            <div
+              class="px-[clamp(1.25rem,0.3738rem+3.5948vw,4.6875rem)] py-[clamp(1.25rem,0.4853rem+3.1373vw,4.25rem)] bg-gray-100 min-h-400"
+            >
+              <h2
+                class="title w-fit text-h3 font-medium text-green border-b uppercase pb-4 mb-8 xl:mb-40"
+              >
+                Kundenstimmen
+              </h2>
+
+              <div class="swiper review-swiper">
+                <div class="swiper-wrapper">
+                  <!-- Slide 1 -->
+                  <div class="swiper-slide">
+                    <p class="text-light">
+                      Wir sind mit der Arbeit von der Nohl GmbH rundum
+                      zufrieden. Die Beratung war kompetent, das Angebot
+                      transparent und die Umsetzung zuverlässig und hochwertig.
+                      Besonders beeindruckt hat uns die persönliche Betreuung:
+                      Der Geschäftsführer war regelmäßig vor Ort, hat den
+                      Fortschritt begleitet und sich nach unserer Zufriedenheit
+                      erkundigt. Das gesamte Team war freundlich, flexibel und
+                      lösungsorientiert. Wir können GaLa-Bau Nohl
+                      uneingeschränkt weiterempfehlen.
+                    </p>
+                    <div class="mt-15">
+                      <p>Familie Schmidt, Drolshagen</p>
+                      <p class="uppercase text-[#8B8B8B]">
+                        Garten- und Landschaftsbau
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Slide 2: replace with a real client review -->
+                  <div class="swiper-slide">
+                    <p class="text-light">
+                      Wir sind mit der Arbeit von der Nohl GmbH rundum
+                      zufrieden. Die Beratung war kompetent, das Angebot
+                      transparent und die Umsetzung zuverlässig und hochwertig.
+                      Besonders beeindruckt hat uns die persönliche Betreuung:
+                      Der Geschäftsführer war regelmäßig vor Ort, hat den
+                      Fortschritt begleitet und sich nach unserer Zufriedenheit
+                      erkundigt. Das gesamte Team war freundlich, flexibel und
+                      lösungsorientiert. Wir können GaLa-Bau Nohl
+                      uneingeschränkt weiterempfehlen.
+                    </p>
+                    <div class="mt-15">
+                      <p>[Name, Ort]</p>
+                      <p class="uppercase text-[#8B8B8B]">[Leistung]</p>
+                    </div>
+                  </div>
+
+                  <!-- Slide 3: replace with a real client review -->
+                  <div class="swiper-slide">
+                    <p class="text-light">
+                      Wir sind mit der Arbeit von der Nohl GmbH rundum
+                      zufrieden. Die Beratung war kompetent, das Angebot
+                      transparent und die Umsetzung zuverlässig und hochwertig.
+                      Besonders beeindruckt hat uns die persönliche Betreuung:
+                      Der Geschäftsführer war regelmäßig vor Ort, hat den
+                      Fortschritt begleitet und sich nach unserer Zufriedenheit
+                      erkundigt. Das gesamte Team war freundlich, flexibel und
+                      lösungsorientiert. Wir können GaLa-Bau Nohl
+                      uneingeschränkt weiterempfehlen.
+                    </p>
+                    <div class="mt-15">
+                      <p>[Name, Ort]</p>
+                      <p class="uppercase text-[#8B8B8B]">[Leistung]</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Square pagination (outside the swiper so it never overlaps the text) -->
+              <div
+                class="review-pagination flex justify-center gap-3 mx-auto mb-0! mt-20!"
+              ></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-grad py-40 pb-62 text-white font-light">
+        <div class="container">
+          <div
+            class="grid md:grid-cols-3 xl:grid-cols-4 gap-20 md:gap-40 lg:gap-60"
+          >
+            <div>
+              <a href="">
+                <img src="assets/icons/Foter Logo.svg" alt="" />
+              </a>
+              <p>Bahnhofstraße 7</p>
+              <p>51580 Reichshof</p>
+            </div>
+            <div class="xl:col-span-2 flex items-end font-light!">
+              <ul>
+                <li>
+                  <a href="tel:+4922979096212">Telefon: 02297 9096212</a>
+                </li>
+                <li>
+                  <a href="mailto:info@nohl-galabau.de"
+                    >E-Mail: info@nohl-galabau.de</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="flex flex-col md:items-end justify-end w-full">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="23.469"
+                height="23.469"
+                viewBox="0 0 23.469 23.469"
+                class="mb-3"
+              >
+                <defs>
+                  <clipPath id="clip-path">
+                    <path
+                      id="Path_147"
+                      data-name="Path 147"
+                      d="M0-11.851H23.469V-35.32H0Z"
+                      transform="translate(0 35.32)"
+                      fill="none"
+                    />
+                  </clipPath>
+                </defs>
+                <g
+                  id="Group_260"
+                  data-name="Group 260"
+                  transform="translate(0 35.32)"
+                >
+                  <g
+                    id="Group_256"
+                    data-name="Group 256"
+                    transform="translate(0 -35.32)"
+                    clip-path="url(#clip-path)"
+                  >
+                    <g id="Group_255" data-name="Group 255">
+                      <path
+                        id="Path_146"
+                        data-name="Path 146"
+                        d="M-5.926,0c-3.183,0-3.588.013-4.837.073a8.585,8.585,0,0,0-2.844.545,5.678,5.678,0,0,0-2.08,1.355,5.853,5.853,0,0,0-1.355,2.08A8.453,8.453,0,0,0-17.587,6.9c-.053,1.249-.073,1.648-.073,4.837s.013,3.581.073,4.837a8.585,8.585,0,0,0,.545,2.844,5.678,5.678,0,0,0,1.355,2.08,5.764,5.764,0,0,0,2.08,1.355,8.621,8.621,0,0,0,2.844.545c1.249.06,1.648.073,4.837.073s3.581-.013,4.837-.073a8.665,8.665,0,0,0,2.851-.545A5.741,5.741,0,0,0,3.835,21.5a5.853,5.853,0,0,0,1.355-2.08,8.759,8.759,0,0,0,.545-2.844c.053-1.249.073-1.648.073-4.837S5.8,8.153,5.735,6.9a8.759,8.759,0,0,0-.545-2.844,5.764,5.764,0,0,0-1.355-2.08A5.8,5.8,0,0,0,1.755.618,8.665,8.665,0,0,0-1.1.073C-2.344.013-2.743,0-5.926,0m-1.05,2.113h1.05c3.13,0,3.5.013,4.738.066a6.583,6.583,0,0,1,2.179.405,3.647,3.647,0,0,1,1.349.877,3.647,3.647,0,0,1,.877,1.349A6.543,6.543,0,0,1,3.622,6.99c.053,1.236.066,1.608.066,4.738s-.013,3.5-.066,4.738a6.583,6.583,0,0,1-.405,2.179,3.647,3.647,0,0,1-.877,1.349,3.594,3.594,0,0,1-1.349.877,6.543,6.543,0,0,1-2.179.405c-1.236.053-1.608.066-4.738.066s-3.5-.013-4.738-.066a6.583,6.583,0,0,1-2.179-.405,3.647,3.647,0,0,1-1.349-.877,3.647,3.647,0,0,1-.877-1.349,6.543,6.543,0,0,1-.405-2.179c-.053-1.236-.066-1.608-.066-4.738s.013-3.5.066-4.738a6.583,6.583,0,0,1,.405-2.179,3.647,3.647,0,0,1,.877-1.349,3.647,3.647,0,0,1,1.349-.877,6.543,6.543,0,0,1,2.179-.405c1.083-.053,1.5-.066,3.688-.066M.333,4.06A1.409,1.409,0,1,0,1.742,5.468,1.409,1.409,0,0,0,.333,4.06M-5.926,5.708a6.019,6.019,0,0,0-6.02,6.02,6.019,6.019,0,0,0,6.02,6.02,6.019,6.019,0,0,0,6.02-6.02,6.015,6.015,0,0,0-6.02-6.02m0,2.113a3.9,3.9,0,0,1,3.907,3.907,3.9,3.9,0,0,1-3.907,3.907,3.9,3.9,0,0,1-3.907-3.907A3.9,3.9,0,0,1-5.926,7.821"
+                        transform="translate(17.66)"
+                        fill="#fff"
+                      />
+                    </g>
+                  </g>
+                </g>
+              </svg>
+
+              <ul
+                id="menu-footer-menu"
+                class="footer-nav flex flex-wrap gap-y-4 gap-x-10 md:justify-end text-h3 mb-5 w-full"
+              >
+                <li
+                  id="menu-item-78"
+                  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-78"
+                >
+                  <a href="https://www.koch-baupartner.de/impressum/"
+                    >Impressum</a
+                  >
+                </li>
+                <li
+                  id="menu-item-77"
+                  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-77"
+                >
+                  <a
+                    rel="privacy-policy"
+                    href="https://www.koch-baupartner.de/datenschutz/"
+                    >Datenschutz</a
+                  >
+                </li>
+              </ul>
+              <img
+                width="155"
+                height="10"
+                src="https://www.koch-baupartner.de/wp-content/uploads/2026/01/mdk-mediadesign_werbeagentur_in_olpe.png"
+                class="your-class"
+                alt=""
+                decoding="async"
+                loading="lazy"
+                srcset="
+                  https://www.koch-baupartner.de/wp-content/uploads/2026/01/mdk-mediadesign_werbeagentur_in_olpe.png        155w,
+                  https://www.koch-baupartner.de/wp-content/uploads/2026/01/mdk-mediadesign_werbeagentur_in_olpe-150x10.png 150w
+                "
+                sizes="auto, (max-width: 155px) 100vw, 155px"
+              />
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Back to top -->
+      <button
+        x-data="backToTop()"
+        x-show="visible"
+        x-transition.opacity.duration.200
+        @click="scrollToTop"
+        class="fixed bottom-20 right-30 bg-green p-10 text-white z-99999 border"
+        aria-label="Zurück nach oben"
+        title="Zurück nach oben"
+        style="display: none"
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-up"
+        >
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M6 15l6 -6l6 6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/swiper.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        new Swiper(".review-swiper", {
+          loop: true,
+          speed: 700,
+          spaceBetween: 40,
+          autoHeight: true,
+          autoplay: {
+            delay: 6000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          },
+          pagination: {
+            el: ".review-pagination",
+            clickable: true,
+          },
+        });
+      });
+    </script>
+  </body>
+</html>
