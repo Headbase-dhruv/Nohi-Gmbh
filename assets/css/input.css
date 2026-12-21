@@ -300,7 +300,7 @@
   }
 
   .mega_menu .sub-menu a {
-    @apply relative text-2xl text-[#2E2E2E] font-light;
+    @apply relative text-2xl text-[#2E2E2E] font-light w-full;
   }
 
   /* .mega_menu .sub-menu a::after {
@@ -308,16 +308,16 @@
   } */
 
   .mega_menu .sub-menu a:hover {
-    @apply font-medium duration-200 transition-all;
+    @apply font-medium duration-300 transition-all;
   }
 
   .mega_menu .sub-menu a:hover::after {
-    @apply w-fit;
+    @apply w-full;
   }
 
   .mega_menu .sub-menu a::before,
   .mega_menu .sub-menu a.active::before {
-    @apply content-['■'] absolute text-sm align-middle text-green inline-block mr-10 right-full top-1/2 -translate-y-1/2 opacity-0 transition-all duration-300 ml-10;
+    @apply content-['■'] absolute text-sm align-middle text-green inline-block mr-10 right-full top-1/2 -translate-y-1/2 opacity-0 transition-all duration-300 ml-10 font-medium;
   }
 
   .mega_menu .sub-menu a:hover::before,

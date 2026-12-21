@@ -1433,6 +1433,7 @@
   }
   .mega_menu .sub-menu a {
     position: relative;
+    width: 100%;
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
     --tw-font-weight: var(--font-weight-light);
@@ -1445,11 +1446,11 @@
     transition-property: all;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
-    --tw-duration: 200ms;
-    transition-duration: 200ms;
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
   }
   .mega_menu .sub-menu a:hover::after {
-    width: fit-content;
+    width: 100%;
   }
   .mega_menu .sub-menu a::before, .mega_menu .sub-menu a.active::before {
     position: absolute;
@@ -1463,6 +1464,8 @@
     vertical-align: middle;
     font-size: var(--text-sm);
     line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
     color: var(--color-green);
     opacity: 0%;
     transition-property: all;
