@@ -1,0 +1,20 @@
+<svg id="Group_265" data-name="Group 265" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="114.935" height="118.459" viewBox="0 0 114.935 118.459">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_132" data-name="Rectangle 132" width="114.935" height="118.459" fill="#439b46"/>
+    </clipPath>
+  </defs>
+  <rect id="Rectangle_124" data-name="Rectangle 124" width="8.967" height="50.195" transform="translate(20.012 46.12)" fill="#439b46"/>
+  <rect id="Rectangle_125" data-name="Rectangle 125" width="8.967" height="50.195" transform="translate(42.079 46.12)" fill="#439b46"/>
+  <rect id="Rectangle_126" data-name="Rectangle 126" width="8.966" height="50.195" transform="translate(63.991 46.12)" fill="#439b46"/>
+  <rect id="Rectangle_127" data-name="Rectangle 127" width="8.966" height="50.195" transform="translate(85.981 46.12)" fill="#439b46"/>
+  <rect id="Rectangle_128" data-name="Rectangle 128" width="82.681" height="6.184" transform="translate(16.08 37.812)" fill="#439b46"/>
+  <rect id="Rectangle_129" data-name="Rectangle 129" width="92.79" height="5.735" transform="translate(11.235 98.474)" fill="#439b46"/>
+  <rect id="Rectangle_130" data-name="Rectangle 130" width="114.935" height="5.735" transform="translate(0 112.724)" fill="#439b46"/>
+  <rect id="Rectangle_131" data-name="Rectangle 131" width="103.897" height="5.735" transform="translate(5.574 105.686)" fill="#439b46"/>
+  <g id="Group_264" data-name="Group 264" transform="translate(0 0)">
+    <g id="Group_263" data-name="Group 263" clip-path="url(#clip-path)">
+      <path id="Path_147" data-name="Path 147" d="M106.506,32.095h.016L55.4,0,4.387,32.095h.034A2.138,2.138,0,0,0,3.563,33.8c0,1.187.962,1.58,2.15,1.58h99.5c1.187,0,2.15-.393,2.15-1.58a2.136,2.136,0,0,0-.857-1.709" transform="translate(2.009 0)" fill="#439b46" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

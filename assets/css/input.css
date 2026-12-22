@@ -196,6 +196,18 @@
     @apply right-full;
   }
 
+  .hover_underline {
+  @apply relative inline-block;
+}
+
+.hover_underline::after {
+  @apply content-[''] absolute left-0 bottom-0 w-full border-b border-current scale-x-0 origin-left transition-transform duration-300;
+}
+
+.hover_underline:hover::after {
+  @apply scale-x-100;
+}
+
   .testimonial_swiper .swiper-pagination {
     @apply static! flex! justify-center;
   }
@@ -654,3 +666,15 @@
   opacity: 1;
 }
 
+.text ul {
+  @apply ml-20 list-none;
+}
+
+.text li {
+  @apply relative pl-16;
+}
+
+.text li::before {
+  content: "•";
+  @apply absolute left-0;
+}
