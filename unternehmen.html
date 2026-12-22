@@ -64,7 +64,7 @@
         <div class="container px-16!">
           <div class="flex justify-between items-center gap-100">
             <a
-              href="./index.html  "
+              href="./index.html"
               aria-label="Homepage"
               class="w-160 xsm:w-250"
             >
@@ -119,7 +119,7 @@
                 x-transition:leave="transition-opacity ease-in-out duration-300"
                 x-transition:leave-start="opacity-100"
                 x-transition:leave-end="opacity-0"
-                class="fixed left-0 top-90 xsm:top-120 size-full shadow-lg z-[9999] py-6 bg-gray"
+                class="fixed left-0 top-90 xsm:top-120 size-full shadow-lg z-9999 py-6 bg-gray"
                 style="display: none"
               >
                 <nav
@@ -144,9 +144,7 @@
                       id="menu-item-54"
                       class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-54"
                     >
-                      <a href="https://www.koch-baupartner.de/unternehmen/"
-                        >Unternehmen</a
-                      >
+                      <a href="./unternehmen.html">Unternehmen</a>
                       <ul class="sub-menu">
                         <li
                           id="menu-item-65"
@@ -278,13 +276,13 @@
 
       <!-- Main -->
       <main id="primary">
-        <!-- Hero slider -->
+        <!-- Hero -->
         <section
           class="bg-green relative z-1 sm:min-h-[calc(100dvh)] flex flex-col justify-end sm:pb-170 sm:pt-300"
         >
           <div class="container 4xl:max-w-full 4xl:pl-0! 4xl:pr-16!">
             <div
-              class="bg-green/90 text-white py-16 xsm:py-40 sm:p-30 w-fit xl:max-w-[65%] 4xl:!pl-[calc((100%-1368px)/2)]"
+              class="bg-green/90 text-white py-16 xsm:py-40 sm:p-30 w-fit xl:max-w-[65%] 4xl:pl-[calc((100%-1368px)/2)]!"
             >
               <h1 class="w-fit text-h1 uppercase font-medium mb-10">
                 Wir schaffen Raum für neue Möglichkeiten.
@@ -304,7 +302,7 @@
                 href="/unternehmen"
                 class="animated_line uppercase text-h3 font-medium"
               >
-                Unternehmen &gt;&gt;
+                Jetzt anfragen &gt;&gt;
               </a>
             </div>
           </div>
@@ -323,14 +321,7 @@
                 fetchpriority="high"
               />
 
-              <!-- Scroll-down arrow -->
-              <div class="arr">
-                <a class="contt active" href="#start">
-                  <div class="chevron"></div>
-                  <div class="chevron"></div>
-                  <div class="chevron"></div>
-                </a>
-              </div>
+             
             </div>
           </div>
         </section>
@@ -384,16 +375,18 @@
           ></div>
         </section>
 
-        <section class="py-spc">
-          <div class="container px-0!">
-            <div class="p-spc bg-mercury grid grid-cols-3">
-              <div class="col-span-2">
+        <section class="my-spc">
+          <div class="container">
+            <div
+              class="p-20 sm:p-65 bg-mercury grid xl:grid-cols-3 gap-y-50 gap-x-150"
+            >
+              <div class="xl:col-span-2">
                 <h2
-                  class="title w-fit text-h3 font-medium text-green border-b uppercase pb-4 mb-8 xl:mb-40"
+                  class="title w-fit text-h3 font-medium text-green border-b uppercase pb-4 mb-8 xl:mb-15"
                 >
                   Geschichte
                 </h2>
-                <h3 class="text-h1 uppercase font-medium mb-14 xl:mb-28">
+                <h3 class="text-h1 uppercase font-medium mb-8 xl:mb-10">
                   Über 60 Jahre Erfahrung. <br />
                   Heute für Sie vielfältig im Einsatz.
                 </h3>
@@ -414,9 +407,265 @@
                   </p>
                 </div>
               </div>
-              <div class="flex flex-col justify-center items-end">
-                <img src="assets/icons/Geschichte_Logo.svg" alt="" />
-                <img src="assets/icons/Logo ohne Unterzeile.svg" alt="" />
+              <div
+                class="not-xl:grid sm:grid-cols-2 xl:flex flex-col justify-center gap-50 xl:gap-20 not-xl:items-end"
+              >
+                <div>
+                  <img
+                    src="assets/icons/Geschichte_Logo.svg"
+                    alt=""
+                    class="w-fit"
+                  />
+                  <div
+                    class="flex items-center gap-10 text-h3 font-medium text-black mb-4 xl:mb-8 ml-15"
+                  >
+                    <img
+                      src="./assets/icons/RightArrow.svg"
+                      alt="right icon"
+                      class="w-22 shrink-0"
+                    />
+                    <h4>Seit 1959</h4>
+                  </div>
+                </div>
+                <img
+                  src="assets/icons/Logo ohne Unterzeile.svg"
+                  alt=""
+                  class="w-fit"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Working -->
+        <section class=" py-spc text-white relative " id="werte">
+          <img src="./assets/images/GmbH_Bg.webp" alt="" class="absolute inset-0  z-10  size-full object-cover mix-blend-luminosity opacity-6">
+          <div class="bg-[#05340B] absolute size-full inset-0  z-0 "></div>
+          <div class="container relative z-20">
+            <h2
+              class="title w-fit text-h3 font-medium border-b uppercase mb-12 xl:mb-24"
+            >
+              Nohl GmbH
+            </h2>
+            <h3 class="text-h1 uppercase font-medium mb-34 xl:mb-68 max-w-850">
+              Werte, die uns leiten
+            </h3>
+            <div class="image mb-34 xl:mb-68 xxl:hidden">
+              <img
+                width="650"
+                height="650"
+                src="./assets/images/NohlGmbH_Img.jpg"
+                class="aspect-video object-cover"
+                alt=""
+                decoding="async"
+                srcset="
+                  ./assets/images/NohlGmbH_Img.jpg  650w,
+                  ./assets/images/NohlGmbH_Img.jpg 300w,
+                  ./assets/images/NohlGmbH_Img.jpg 150w
+                "
+                sizes="(max-width: 650px) 100vw, 650px"
+              />
+            </div>
+            <div
+              class="grid lg:grid-cols-2 xxl:grid-cols-3 gap-x-30 gap-y-30 xl:gap-y-100"
+            >
+              <!-- Repeater Items -->
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Erfahrung.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-1"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">Erfahrung</h4>
+                  <div class="font-light">
+                    <p>
+                      Über 60 Jahre Erfahrung im Garten- und Landschaftsbau bilden die Grundlage unserer Arbeit.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Qualität.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-2"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">
+                    Qualität
+                  </h4>
+                  <div class="font-light">
+                    <p>
+                      Wir stehen für fachgerechtes, sauberes und langlebiges Handwerk.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="relative -mr-[clamp(0rem,-25.2404rem+28.8462vw,9.375rem)] hidden xxl:block"
+              >
+                <img
+                  width="650"
+                  height="650"
+                  src="./assets/images/NohlGmbH_Img.jpg"
+                  class="absolute bottom-0 left-0 aspect-square object-cover"
+                  alt=""
+                  decoding="async"
+                  loading="lazy"
+                  srcset="
+                    ./assets/images/NohlGmbH_Img.jpg    650w,
+                    ./assets/images/NohlGmbH_Img.jpg 300w,
+                    ./assets/images/NohlGmbH_Img.jpg 150w
+                  "
+                  sizes="auto, (max-width: 650px) 100vw, 650px"
+                />
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Zuverlässigkeit.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-3"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">
+                    Zuverlässigkeit
+                  </h4>
+                  <div class="font-light">
+                    <p>
+                     Wir halten Absprachen ein und setzen Projekte verlässlich um.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Persönlichkeit.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-4"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">Persönlichkeit </h4>
+                  <div class="font-light">
+                    <p>
+                      Wir setzen auf direkten Kontakt, kurze Wege und eine individuelle Betreuung.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Lösungsorientierung.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-5"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">
+                    Lösungsorientierung
+                  </h4>
+                  <div class="font-light">
+                    <p>
+                      Wir suchen nicht nur Probleme, sondern entwickeln praktikable Lösungen.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Flexibilität.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-6"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">
+                    Flexibilität 
+                  </h4>
+                  <div class="font-light">
+                    <p>
+                      Wir gehen auf individuelle Anforderungen und unterschiedliche Projekte ein.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Verantwortung.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-7"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">
+                    Verantwortung
+                  </h4>
+                  <div class="font-light">
+                    <p>
+                      Wir arbeiten sorgfältig, bewusst und verantwortungsvoll gegenüber Kunden, Mitarbeitern und Umwelt.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col xsm:flex-row items-start gap-12">
+                <div class="bg-green clip1 py-10 pl-15 pr-35 shrink-0">
+                  <img
+                    width="90"
+                    height="90"
+                    src="./assets/icons/Regionalität.svg"
+                    class="w-50 xl:w-auto"
+                    alt="icon-8"
+                    decoding="async"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h4 class="text-h3 mb-7 xl:mb-15 font-medium">Regionalität</h4>
+                  <div class="font-light">
+                    <p>
+                      Wir sind mit Reichshof und der Region verbunden und kennen die örtlichen Gegebenheiten.
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -432,8 +681,134 @@
             <h3 class="text-h1 uppercase font-medium mb-14 xl:mb-28">
               Wir unterstützen Sie bei Ihrem vorhaben
             </h3>
-            <div class="grid-cols-">
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-60 xxl:gap-150">
+              <div class="flex flex-col h-full">
+                <!-- Profile Image -->
+                <div class="aspect-square overflow-hidden">
+                  <img
+                    src="./assets/images/Profile.webp"
+                    alt="Thomas Augustat"
+                    class="size-full object-cover object-center"
+                  />
+                </div>
 
+                <!-- Profile Content -->
+                <div class="p-12 flex flex-col flex-1">
+                  <h3 class="text-h3 text-green font-medium mb-8 sm:mb-18">
+                    Garten- & Landschaftsbau
+                  </h3>
+
+                  <h3 class="text-h3 font-medium mb-6 sm:mb-14">
+                    Thomas Augustat
+                  </h3>
+
+                  <div
+                    class="flex items-center gap-8 font-light text-black mb-4 xl:mb-8"
+                  >
+                    <img
+                      src="./assets/icons/RightArrow.svg"
+                      alt=""
+                      class="w-22 shrink-0"
+                    />
+                    <span>GaLaBau Meister</span>
+                  </div>
+
+                  <div class="font-medium space-y-6 my-28 sm:my-40">
+                    <p>Telefon: 02297 9096212</p>
+                    <p>Mobil: 0171 9967054</p>
+                    <p>E-Mail: info@nohl-galabau.de</p>
+                  </div>
+
+                  <!-- Button -->
+                  <div class="mt-auto">
+                    <a
+                      href="/kontakt/"
+                      class="relative isolate inline-block overflow-hidden bg-grad text-white py-8 px-16 font-medium text-h3 before:absolute before:inset-0 before:-z-10 before:bg-darkgreen before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100"
+                    >
+                      Kontakt aufnehmen →
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-col h-full">
+                <div class="aspect-square overflow-hidden">
+                  <img
+                    src="./assets/images/Profile.webp"
+                    alt=""
+                    class="size-full object-cover object-center"
+                  />
+                </div>
+                <div class="p-12 flex flex-col flex-1">
+                  <h4 class="text-h3 text-green font-medium mb-8 sm:mb-18">
+                    Tiefbau, Abbruch und Winterdienst
+                  </h4>
+                  <h4 class="text-h3 font-medium mb-6 sm:mb-14">
+                    Thomas Backmann
+                  </h4>
+                  <div
+                    class="flex items-center gap-8 font-light text-black mb-4 xl:mb-8"
+                  >
+                    <img
+                      src="./assets/icons/RightArrow.svg"
+                      alt="right icon"
+                      class="w-22 shrink-0"
+                    />
+                    <h4>Straßentiefbaumeister</h4>
+                  </div>
+                  <div class="font-medium space-y-6 my-28 sm:my-40">
+                    <h4>Telefon: 02297 9096212</h4>
+                    <h4>Mobil: 0151 12070214</h4>
+                    <h4>E-Mail: backmann@nohl-galabau.de</h4>
+                  </div>
+                  <div class="mt-auto">
+                    <a
+                      href="/kontakt/"
+                      class="relative isolate overflow-hidden bg-grad text-white py-8 px-16 font-medium text-h3 before:absolute before:inset-0 before:-z-10 before:bg-darkgreen before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100"
+                      >Kontakt aufnehmen →</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col h-full">
+                <div class="aspect-square overflow-hidden">
+                  <img
+                    src="./assets/images/Profile3.webp"
+                    alt=""
+                    class="size-full object-cover object-center"
+                  />
+                </div>
+                <div class="p-12 flex flex-col flex-1">
+                  <h4 class="text-h3 text-green font-medium mb-8 sm:mb-18">
+                    Garten- & Landschaftsbau
+                  </h4>
+                  <h4 class="text-h3 font-medium mb-6 sm:mb-14">
+                    Karsten Jung
+                  </h4>
+                  <div
+                    class="flex items-center gap-8 font-light text-black mb-4 xl:mb-8"
+                  >
+                    <img
+                      src="./assets/icons/RightArrow.svg"
+                      alt="right icon"
+                      class="w-22 shrink-0"
+                    />
+                    <h4>Inhaber</h4>
+                  </div>
+                  <div class="font-medium space-y-6 my-28 sm:my-40">
+                    <h4>Mobil: 0151 - 12689566</h4>
+                    <h4></h4>
+                    <h4></h4>
+                  </div>
+                  <div class="mt-auto">
+                    <a
+                      href="/kontakt/"
+                      class="relative isolate overflow-hidden bg-grad text-white py-8 px-16 font-medium text-h3 before:absolute before:inset-0 before:-z-10 before:bg-darkgreen before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100"
+                      >Kontakt aufnehmen →</a
+                    >
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -552,7 +927,7 @@
         x-show="visible"
         x-transition.opacity.duration.200
         @click="scrollToTop"
-        class="fixed bottom-20 right-80 bg-green p-10 text-white z-[99999] border"
+        class="fixed bottom-20 right-30 bg-green p-10 text-white z-99999 border"
         aria-label="Zurück nach oben"
         title="Zurück nach oben"
         style="display: none"
