@@ -370,7 +370,7 @@
   }
 
   .wpcf7-form :is(input, textarea) {
-    @apply bg-[#EBECEC] p-6.5 w-full;
+    @apply bg-card-gray p-6.5 w-full;
   }
 
   .wpcf7-form-control-wrap {
@@ -677,4 +677,7 @@
 .text li::before {
   content: "•";
   @apply absolute left-0;
+}
+[x-cloak] {
+  display: none !important;
 }
