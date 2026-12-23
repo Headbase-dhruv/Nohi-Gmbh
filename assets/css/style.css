@@ -964,6 +964,9 @@
   .py-spc {
     padding-block: var(--spacing-spc);
   }
+  .pt-7 {
+    padding-top: calc(var(--spacing) * 7);
+  }
   .pt-50 {
     padding-top: calc(var(--spacing) * 50);
   }
@@ -1630,6 +1633,9 @@
     .xl\:py-115 {
       padding-block: calc(var(--spacing) * 115);
     }
+    .xl\:pt-0 {
+      padding-top: 0px;
+    }
   }
   @media (width >= 1352px) {
     .xxl\:-mt-160 {
@@ -1643,6 +1649,9 @@
     }
     .xxl\:hidden {
       display: none;
+    }
+    .xxl\:max-w-\[90\%\] {
+      max-width: 90%;
     }
     .xxl\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
