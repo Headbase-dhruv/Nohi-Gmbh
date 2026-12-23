@@ -24,7 +24,7 @@
   /* New Coloru */
   --color-green: #439b46;
   --color-darkgreen: #396439;
-  --color-mercury: #ececec;
+  --color-card-gray: #EBECEC;
   --background-image-grad: linear-gradient(135deg, #439b46 0%, #396439 100%);
 
   --text-h1: clamp(1.875rem, 1.75rem + 0.625vw, 2.5rem);
