@@ -394,7 +394,7 @@
   }
 
   .wpcf7-form .wpcf7-submit {
-    @apply bg-red text-white py-8 px-16 font-medium text-h3 hover:bg-brown w-fit mx-auto uppercase;
+    @apply bg-white text-darkgreen py-8 px-16 font-medium text-h3 hover:bg-green w-fit mx-auto uppercase;
   }
 
   .wpcf7-form p:has(.wpcf7-submit) {

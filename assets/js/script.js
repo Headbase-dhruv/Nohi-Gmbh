@@ -169,7 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
     loop: true,
     speed: 700,
     spaceBetween: 40,
-    autoHeight: true,                // reviews of different lengths
+    // autoHeight: true,                // reviews of different lengths
     autoplay: {
       delay: 6000,
       disableOnInteraction: false,
