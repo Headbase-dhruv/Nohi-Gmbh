@@ -465,6 +465,9 @@
   .mb-24 {
     margin-bottom: calc(var(--spacing) * 24);
   }
+  .mb-25 {
+    margin-bottom: calc(var(--spacing) * 25);
+  }
   .mb-26 {
     margin-bottom: calc(var(--spacing) * 26);
   }
@@ -485,6 +488,12 @@
   }
   .mb-75 {
     margin-bottom: calc(var(--spacing) * 75);
+  }
+  .mb-\[clamp\(24px\,3\.125vw\,60px\)\] {
+    margin-bottom: clamp(24px, 3.125vw, 60px);
+  }
+  .mb-\[clamp\(30px\,calc\(21px\+2\.8125vw\)\,75px\)\] {
+    margin-bottom: clamp(30px, calc(21px + 2.8125vw), 75px);
   }
   .ml-12 {
     margin-left: calc(var(--spacing) * 12);
@@ -943,6 +952,9 @@
   .py-40 {
     padding-block: calc(var(--spacing) * 40);
   }
+  .py-42 {
+    padding-block: calc(var(--spacing) * 42);
+  }
   .py-60 {
     padding-block: calc(var(--spacing) * 60);
   }
@@ -1389,6 +1401,9 @@
     .sm\:px-55 {
       padding-inline: calc(var(--spacing) * 55);
     }
+    .sm\:py-60 {
+      padding-block: calc(var(--spacing) * 60);
+    }
     .sm\:pt-300 {
       padding-top: calc(var(--spacing) * 300);
     }
@@ -1516,6 +1531,9 @@
     .xl\:mb-44 {
       margin-bottom: calc(var(--spacing) * 44);
     }
+    .xl\:mb-55 {
+      margin-bottom: calc(var(--spacing) * 55);
+    }
     .xl\:mb-56 {
       margin-bottom: calc(var(--spacing) * 56);
     }
@@ -1606,6 +1624,9 @@
     .xl\:py-50 {
       padding-block: calc(var(--spacing) * 50);
     }
+    .xl\:py-60 {
+      padding-block: calc(var(--spacing) * 60);
+    }
     .xl\:py-115 {
       padding-block: calc(var(--spacing) * 115);
     }
@@ -1613,6 +1634,9 @@
   @media (width >= 1352px) {
     .xxl\:-mt-160 {
       margin-top: calc(var(--spacing) * -160);
+    }
+    .xxl\:mb-40 {
+      margin-bottom: calc(var(--spacing) * 40);
     }
     .xxl\:block {
       display: block;
